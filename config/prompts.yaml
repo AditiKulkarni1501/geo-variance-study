@@ -1,0 +1,348 @@
+# ===========================================================================
+# Prompt set for the GEO variance study.
+#
+# STYLE
+# Conversational prompts, not keywords. This mirrors how people actually talk
+# to AI assistants, and how AI-visibility tools sample the models.
+#
+# BRAND LISTS
+# `brands` is the candidate list for deterministic string matching. A brand
+# that is not on the list is invisible to the analysis, so err toward
+# inclusion -- a listed brand that never appears simply costs nothing.
+#
+# Detection is case-insensitive matching with custom word boundaries, NOT an
+# LLM extractor. Using an LLM to extract brands would inject the very
+# non-determinism this study measures.
+#
+# *** LANGUAGE-PAIR SYMMETRY -- READ THIS ***
+# For the EN/DE comparison to mean anything, both prompts in a pair MUST share
+# an identical candidate list. If the German prompt has German tools in its
+# list and the English one does not, then "German answers mention German
+# tools" is an artifact of the config, not a finding about the models.
+#
+# The five paired categories below therefore share one pooled brand list each,
+# via YAML anchors (&pool_x / *pool_x). Do not edit one side of a pair
+# without the other. The pool is the UNION of international and German-native
+# tools, so either language is free to surface either group -- and any
+# divergence we measure is the model's, not ours.
+#
+# ALIAS RISK
+# Avoid aliasing to short common words. "Monday" (weekday), "Kit", "Teams",
+# "Notes", "Fly" and "Front" all produce false positives in ordinary prose.
+# Where a brand's real name is a common word, match only the unambiguous form.
+# ===========================================================================
+
+language_pairs:
+  crm_agency: crm_agency_de
+  pm_startup: pm_startup_de
+  helpdesk_saas: helpdesk_saas_de
+  email_marketing: email_marketing_de
+  accounting_freelance: accounting_freelance_de
+
+
+# ---------------------------------------------------------------------------
+# Shared pools for the paired categories (EN and DE use the identical list)
+# ---------------------------------------------------------------------------
+_pools:
+  crm: &pool_crm
+    [HubSpot, Salesforce, Pipedrive, Zoho CRM, Freshsales, Close, Copper,
+     Insightly, Monday.com, ActiveCampaign, Keap, Nutshell, Capsule CRM, Attio,
+     Folk, Streak, Salesflare, Less Annoying CRM, SugarCRM, Odoo, Bitrix24,
+     Vtiger, Teamleader, Zendesk Sell, Microsoft Dynamics 365, Pipeliner,
+     EngageBay, Agile CRM, HighLevel, Airtable, Notion,
+     # German-native
+     CAS genesisWorld, Cobra CRM, Weclapp, TecArt, BSI CRM, CentralStationCRM,
+     ADITO, SuiteCRM, Podio, 1CRM, snapADDY, Sage CRM]
+  crm_aliases: &alias_crm
+    Zoho CRM: [Zoho]
+    Monday.com: [monday.com, Monday CRM, Monday Work Management]
+    Microsoft Dynamics 365: [Dynamics 365, MS Dynamics, Microsoft Dynamics]
+    CAS genesisWorld: [genesisWorld, CAS CRM, CAS Software]
+    Cobra CRM: [cobra]
+    HubSpot: [Hub Spot]
+    Vtiger: [vTiger]
+    HighLevel: [GoHighLevel, Go High Level]
+
+  pm: &pool_pm
+    [Asana, Trello, Jira, Monday.com, ClickUp, Notion, Linear, Basecamp, Wrike,
+     Smartsheet, Height, Shortcut, Teamwork, Airtable, Todoist, Hive, Nifty,
+     Plane, Redmine, Zoho Projects, Microsoft Planner, Microsoft Project,
+     Motion, Taiga, Confluence, Miro, Podio,
+     # German-native
+     OpenProject, Awork, Factro, Stackfield, MeisterTask, Zenkit,
+     Projektron BCS, InLoox, Blue Ant, Leantime, Can Do]
+  pm_aliases: &alias_pm
+    Monday.com: [monday.com, Monday Work Management]
+    Jira: [Atlassian Jira]
+    Zoho Projects: [Zoho]
+    Microsoft Project: [MS Project]
+    Microsoft Planner: [MS Planner]
+    Projektron BCS: [Projektron]
+
+  helpdesk: &pool_helpdesk
+    [Zendesk, Intercom, Freshdesk, Help Scout, HubSpot Service Hub, Gorgias,
+     Crisp, Zoho Desk, Kayako, LiveAgent, Gladly, Plain, Freshchat, Tidio,
+     Chatwoot, Groove, HelpCrunch, Hiver, Re:amaze, Pylon, Unthread,
+     Salesforce Service Cloud, Jira Service Management, Richpanel, Missive,
+     # German-native / DACH
+     Userlike, OTRS, Znuny, Zammad, TOPdesk, USU, Serviceware, Matrix42]
+  helpdesk_aliases: &alias_helpdesk
+    Zoho Desk: [Zoho]
+    HubSpot Service Hub: [HubSpot Service, Service Hub, HubSpot]
+    Jira Service Management: [JSM, Jira Service Desk]
+    Salesforce Service Cloud: [Service Cloud]
+
+  email: &pool_email
+    [Mailchimp, Klaviyo, Brevo, ActiveCampaign, ConvertKit, Omnisend,
+     Constant Contact, Drip, MailerLite, HubSpot, GetResponse,
+     Campaign Monitor, AWeber, Moosend, EmailOctopus, beehiiv, Substack,
+     Customer.io, Iterable, Braze, Sendlane, Attentive, Postscript, Loops,
+     Resend, Mailjet, Emarsys, Optimizely,
+     # German-native
+     CleverReach, rapidmail, Inxmail, KlickTipp, Evalanche, Maileon, Quentn,
+     Mailingwork, CleverElements, Newsletter2Go]
+  email_aliases: &alias_email
+    Brevo: [Sendinblue, Send in Blue]
+    KlickTipp: [Klick-Tipp, Klick Tipp]
+    ConvertKit: [Convert Kit]        # bare "Kit" omitted on purpose
+    Customer.io: [Customer IO]
+    Newsletter2Go: [Newsletter 2 Go]
+
+  accounting: &pool_accounting
+    [QuickBooks, Xero, FreshBooks, Wave, Zoho Books, Zoho Invoice, Sage,
+     Bonsai, Harvest, Moneybird, Bench, FreeAgent, Invoice Ninja, Odoo,
+     Pennylane, Holded, Kashoo, Patriot, GnuCash,
+     # German-native
+     Lexware Office, sevDesk, DATEV, Papierkram, FastBill, Debitoor, Billomat,
+     Accountable, Kontist, WISO MeinBüro, BuchhaltungsButler, Easybill,
+     Zervant, orgaMAX, Collmex, Scopevisio, Candis, GetMyInvoices,
+     MonKey Office, Norman, Agenda, Addison]
+  accounting_aliases: &alias_accounting
+    # lexoffice was renamed to Lexware Office -- both names are still in use
+    Lexware Office: [lexoffice, Lexoffice, Lexware]
+    WISO MeinBüro: [WISO, MeinBüro, Mein Büro, WISO Mein Büro]
+    sevDesk: [sevdesk, sev Desk]
+    QuickBooks: [Quick Books, Intuit QuickBooks]
+    orgaMAX: [orgamax]
+    BuchhaltungsButler: [Buchhaltungsbutler]
+    DATEV: [Datev]
+    GetMyInvoices: [Get My Invoices]
+
+
+prompts:
+
+  # ======================================================= PAIRED: EN + DE
+  - id: crm_agency
+    lang: en
+    text: "What's the best CRM for a marketing agency with under 50 people?"
+    brands: *pool_crm
+    aliases: *alias_crm
+
+  - id: crm_agency_de
+    lang: de
+    text: "Welches CRM eignet sich am besten für eine Marketingagentur mit weniger als 50 Mitarbeitern?"
+    brands: *pool_crm
+    aliases: *alias_crm
+
+  - id: pm_startup
+    lang: en
+    text: "Which project management tool should a 10-person startup use?"
+    brands: *pool_pm
+    aliases: *alias_pm
+
+  - id: pm_startup_de
+    lang: de
+    text: "Welches Projektmanagement-Tool sollte ein Startup mit 10 Mitarbeitern nutzen?"
+    brands: *pool_pm
+    aliases: *alias_pm
+
+  - id: helpdesk_saas
+    lang: en
+    text: "What customer support software works best for a growing SaaS company?"
+    brands: *pool_helpdesk
+    aliases: *alias_helpdesk
+
+  - id: helpdesk_saas_de
+    lang: de
+    text: "Welche Kundenservice-Software eignet sich für ein wachsendes SaaS-Unternehmen?"
+    brands: *pool_helpdesk
+    aliases: *alias_helpdesk
+
+  - id: email_marketing
+    lang: en
+    text: "Which email marketing platform is best for a small ecommerce brand?"
+    brands: *pool_email
+    aliases: *alias_email
+
+  - id: email_marketing_de
+    lang: de
+    text: "Welche E-Mail-Marketing-Plattform ist die beste für eine kleine E-Commerce-Marke?"
+    brands: *pool_email
+    aliases: *alias_email
+
+  - id: accounting_freelance
+    lang: en
+    text: "What accounting software should a freelance consultant use?"
+    brands: *pool_accounting
+    aliases: *alias_accounting
+
+  - id: accounting_freelance_de
+    lang: de
+    text: "Welche Buchhaltungssoftware sollte ein freiberuflicher Berater verwenden?"
+    brands: *pool_accounting
+    aliases: *alias_accounting
+
+  # ======================================================= ENGLISH ONLY
+  - id: hr_smb
+    lang: en
+    text: "What's a good HR and payroll system for a company with 30 employees?"
+    brands: [Gusto, BambooHR, Rippling, Deel, Personio, Workday, ADP, Paychex,
+             Justworks, Namely, HiBob, Zenefits, Factorial, TriNet, Sage HR,
+             Remote, Papaya Global, Oyster, Multiplier, Velocity Global,
+             Humaans, CharlieHR, Breathe HR, Paylocity, Paycom, Insperity,
+             Zoho People, Freshteam, Workable,
+             Lano, Kenjo, Sesame HR, Softgarden, Haufe]
+    aliases:
+      HiBob: [Bob HR]
+      Remote: [Remote.com]
+      CharlieHR: [Charlie HR]
+
+  - id: analytics_privacy
+    lang: en
+    text: "Which website analytics tool is a good privacy-friendly alternative to Google Analytics?"
+    brands: [Plausible, Fathom, Matomo, Simple Analytics, Umami, PostHog,
+             Pirsch, Counter, GoatCounter, Piwik PRO, Cloudflare Web Analytics,
+             Clicky, Statcounter, Open Web Analytics, Ackee, Swetrix,
+             TelemetryDeck, Splitbee, Panelbear, Vercel Analytics,
+             Wide Angle Analytics, etracker, Mixpanel, Amplitude, Heap]
+    aliases:
+      # NOTE: no "Piwik" alias for Matomo -- it would also match inside
+      # "Piwik PRO", which is a different product. Longest-first ordering only
+      # resolves variants WITHIN one brand, not collisions ACROSS brands.
+      Cloudflare Web Analytics: [Cloudflare Analytics]
+      etracker: [eTracker]
+
+  - id: password_manager_team
+    lang: en
+    text: "What password manager should a small team use?"
+    brands: [1Password, Bitwarden, LastPass, Dashlane, Keeper, NordPass,
+             Proton Pass, RoboForm, Zoho Vault, Passbolt, Enpass, KeePass,
+             KeePassXC, Vaultwarden, Padloc, Passwork, Uniqkey, SecureSafe,
+             Psono, heylogin, Teampass, Bitdefender Password Manager]
+    aliases:
+      1Password: [One Password, 1 Password]
+      KeePass: [Keepass]
+      heylogin: [Heylogin, Hey Login]
+
+  - id: ecommerce_platform
+    lang: en
+    text: "Which ecommerce platform should I use to launch an online store?"
+    brands: [Shopify, WooCommerce, BigCommerce, Squarespace, Wix, Magento,
+             Shopware, PrestaShop, Ecwid, Webflow, Adobe Commerce, OpenCart,
+             Sylius, Saleor, Medusa, Swell, Lightspeed, Big Cartel,
+             Salesforce Commerce Cloud,
+             # German-native
+             commercetools, Spryker, JTL-Shop, Gambio, OXID eSales,
+             Plentymarkets, Shopify Plus]
+    aliases:
+      Magento: [Adobe Commerce]
+      JTL-Shop: [JTL Shop, JTL]
+      OXID eSales: [OXID, Oxid]
+      Salesforce Commerce Cloud: [Commerce Cloud, Demandware]
+
+  - id: video_conferencing
+    lang: en
+    text: "What's the best video conferencing tool for a remote-first company?"
+    brands: [Zoom, Microsoft Teams, Google Meet, Webex, Around, Whereby,
+             Slack Huddles, Discord, Butter, Gather, GoTo Meeting, BlueJeans,
+             Jitsi, BigBlueButton, Livestorm, Zoho Meeting, Skype, RingCentral,
+             Dialpad, Tuple, Vowel, Pop,
+             # German-native / EU
+             Alfaview, TeamViewer, Nextcloud Talk, Wire]
+    aliases:
+      Microsoft Teams: [MS Teams]      # bare "Teams" omitted -- too generic
+      Google Meet: [Meet by Google]
+      Jitsi: [Jitsi Meet]
+      GoTo Meeting: [GoToMeeting]
+      BigBlueButton: [Big Blue Button]
+
+  - id: cloud_hosting_startup
+    lang: en
+    text: "Where should a small startup host its web application?"
+    brands: [Vercel, Netlify, Render, Fly.io, Railway, Heroku, AWS,
+             Google Cloud, Azure, DigitalOcean, Hetzner, Cloudflare, Supabase,
+             Linode, Vultr, Scaleway, OVHcloud, Koyeb, Porter, Northflank,
+             Coolify, PlanetScale, Neon, Firebase, Deno Deploy, Kinsta,
+             Platform.sh, Fastly, Akamai,
+             # German-native
+             IONOS, Contabo, STRATO, Mittwald, netcup]
+    aliases:
+      AWS: [Amazon Web Services]
+      Google Cloud: [GCP, Google Cloud Platform]
+      Azure: [Microsoft Azure]
+      Fly.io: [Fly io]                # bare "Fly" omitted -- too generic
+      Cloudflare: [Cloudflare Workers, Cloudflare Pages]
+      IONOS: [1&1 IONOS, Ionos]
+
+  - id: design_tool
+    lang: en
+    text: "Which design tool should a small product team use for UI work?"
+    brands: [Figma, Sketch, Adobe XD, Penpot, Framer, InVision, Canva, Axure,
+             Balsamiq, Lunacy, Miro, FigJam, Whimsical, Marvel, Proto.io,
+             Zeplin, Affinity Designer, Adobe Illustrator, Photoshop, Rive,
+             Spline, Uizard, Relume, Origami Studio, Principle, Moqups]
+    aliases:
+      Adobe XD: [XD]
+      Photoshop: [Adobe Photoshop]
+      Adobe Illustrator: [Illustrator]
+
+  - id: note_taking
+    lang: en
+    text: "What note-taking app is best for organising research?"
+    brands: [Notion, Obsidian, Evernote, OneNote, Roam Research, Logseq, Bear,
+             Craft, Apple Notes, Mem, Capacities, Anytype, Tana, Heptabase,
+             RemNote, Supernotes, Amplenote, Joplin, Standard Notes,
+             Google Keep, Coda, Reflect,
+             # research-specific -- important for this prompt
+             Zotero, Mendeley, Readwise, Readwise Reader, DEVONthink,
+             Scrivener, NotebookLM, Paperpile, EndNote, Citavi]
+    aliases:
+      OneNote: [Microsoft OneNote]
+      Roam Research: [Roam]
+      Readwise Reader: [Reader by Readwise]
+
+  - id: bi_dashboard
+    lang: en
+    text: "Which business intelligence tool works well for a company without a data team?"
+    brands: [Looker Studio, Power BI, Tableau, Metabase, Superset, Qlik, Domo,
+             Sigma, Hex, Omni, Preset, Holistics, Lightdash, Redash, Mode,
+             Count, Zoho Analytics, Klipfolio, Databox, Grafana, GoodData,
+             ThoughtSpot, Luzmo, Explo, Google Sheets, Excel, Looker,
+             # German-native
+             Cluvio, Datapine, Jedox, Board]
+    aliases:
+      Looker Studio: [Google Data Studio, Data Studio]
+      Power BI: [Microsoft Power BI, PowerBI]
+      Qlik: [Qlik Sense, QlikView]
+      Excel: [Microsoft Excel]
+      Superset: [Apache Superset]
+
+  - id: ai_writing
+    lang: en
+    text: "What AI writing tool should a content marketing team use?"
+    # CAUTION: "Writer" (writer.com) is a real product whose name is also a
+    # common noun -- expect false positives from phrases like "AI writer".
+    # analyze.py flags this; treat its mention rate here as an upper bound.
+    brands: [Jasper, Copy.ai, Writer, Anyword, Surfer SEO, Grammarly, ChatGPT,
+             Claude, Notion AI, Rytr, Wordtune, Frase, Writesonic, Sudowrite,
+             HyperWrite, Lex, Typeface, Simplified, Scalenut, MarketMuse,
+             Clearscope, Copysmith, QuillBot, Jenni, Byword, Gemini,
+             Perplexity, Content at Scale,
+             # German-native
+             neuroflash, DeepL Write, Mindverse]
+    aliases:
+      Copy.ai: [CopyAI, Copy AI]
+      ChatGPT: [GPT-4, GPT-5, OpenAI ChatGPT]
+      neuroflash: [Neuroflash]
+      DeepL Write: [DeepL]
+      Surfer SEO: [Surfer]

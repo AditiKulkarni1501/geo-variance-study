@@ -1,0 +1,4 @@
+.env
+__pycache__/
+*.pyc
+data/raw/answers_dryrun.jsonl

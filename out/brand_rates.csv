@@ -1,0 +1,646 @@
+prompt_id,provider,brand,hits,n,rate,ci_low,ci_high,ci_width,n_needed_for_5pct
+accounting_freelance,dryrun,Accountable,1,30,0.0333,0.0059,0.1667,0.1608,50
+accounting_freelance,dryrun,Addison,1,30,0.0333,0.0059,0.1667,0.1608,50
+accounting_freelance,dryrun,Agenda,5,30,0.1667,0.0734,0.3356,0.2623,214
+accounting_freelance,dryrun,Bench,6,30,0.2,0.095,0.3731,0.278,246
+accounting_freelance,dryrun,Billomat,2,30,0.0667,0.0185,0.2132,0.1948,96
+accounting_freelance,dryrun,Bonsai,6,30,0.2,0.095,0.3731,0.278,246
+accounting_freelance,dryrun,BuchhaltungsButler,3,30,0.1,0.0346,0.2562,0.2216,139
+accounting_freelance,dryrun,Candis,2,30,0.0667,0.0185,0.2132,0.1948,96
+accounting_freelance,dryrun,Collmex,5,30,0.1667,0.0734,0.3356,0.2623,214
+accounting_freelance,dryrun,DATEV,1,30,0.0333,0.0059,0.1667,0.1608,50
+accounting_freelance,dryrun,Debitoor,3,30,0.1,0.0346,0.2562,0.2216,139
+accounting_freelance,dryrun,Easybill,1,30,0.0333,0.0059,0.1667,0.1608,50
+accounting_freelance,dryrun,FastBill,1,30,0.0333,0.0059,0.1667,0.1608,50
+accounting_freelance,dryrun,FreeAgent,4,30,0.1333,0.0531,0.2968,0.2437,178
+accounting_freelance,dryrun,FreshBooks,5,30,0.1667,0.0734,0.3356,0.2623,214
+accounting_freelance,dryrun,GetMyInvoices,1,30,0.0333,0.0059,0.1667,0.1608,50
+accounting_freelance,dryrun,GnuCash,2,30,0.0667,0.0185,0.2132,0.1948,96
+accounting_freelance,dryrun,Harvest,4,30,0.1333,0.0531,0.2968,0.2437,178
+accounting_freelance,dryrun,Holded,3,30,0.1,0.0346,0.2562,0.2216,139
+accounting_freelance,dryrun,Invoice Ninja,6,30,0.2,0.095,0.3731,0.278,246
+accounting_freelance,dryrun,Kashoo,3,30,0.1,0.0346,0.2562,0.2216,139
+accounting_freelance,dryrun,Kontist,3,30,0.1,0.0346,0.2562,0.2216,139
+accounting_freelance,dryrun,Lexware Office,5,30,0.1667,0.0734,0.3356,0.2623,214
+accounting_freelance,dryrun,MonKey Office,5,30,0.1667,0.0734,0.3356,0.2623,214
+accounting_freelance,dryrun,Moneybird,5,30,0.1667,0.0734,0.3356,0.2623,214
+accounting_freelance,dryrun,Norman,2,30,0.0667,0.0185,0.2132,0.1948,96
+accounting_freelance,dryrun,Odoo,2,30,0.0667,0.0185,0.2132,0.1948,96
+accounting_freelance,dryrun,Papierkram,4,30,0.1333,0.0531,0.2968,0.2437,178
+accounting_freelance,dryrun,Patriot,2,30,0.0667,0.0185,0.2132,0.1948,96
+accounting_freelance,dryrun,Pennylane,2,30,0.0667,0.0185,0.2132,0.1948,96
+accounting_freelance,dryrun,QuickBooks,15,30,0.5,0.3315,0.6685,0.3369,385
+accounting_freelance,dryrun,Sage,4,30,0.1333,0.0531,0.2968,0.2437,178
+accounting_freelance,dryrun,Scopevisio,1,30,0.0333,0.0059,0.1667,0.1608,50
+accounting_freelance,dryrun,WISO MeinBüro,4,30,0.1333,0.0531,0.2968,0.2437,178
+accounting_freelance,dryrun,Wave,6,30,0.2,0.095,0.3731,0.278,246
+accounting_freelance,dryrun,Xero,12,30,0.4,0.2459,0.5768,0.3309,369
+accounting_freelance,dryrun,Zervant,3,30,0.1,0.0346,0.2562,0.2216,139
+accounting_freelance,dryrun,Zoho Books,3,30,0.1,0.0346,0.2562,0.2216,139
+accounting_freelance,dryrun,Zoho Invoice,2,30,0.0667,0.0185,0.2132,0.1948,96
+accounting_freelance,dryrun,orgaMAX,3,30,0.1,0.0346,0.2562,0.2216,139
+accounting_freelance,dryrun,sevDesk,2,30,0.0667,0.0185,0.2132,0.1948,96
+accounting_freelance_de,dryrun,Accountable,1,30,0.0333,0.0059,0.1667,0.1608,50
+accounting_freelance_de,dryrun,Addison,3,30,0.1,0.0346,0.2562,0.2216,139
+accounting_freelance_de,dryrun,Bench,2,30,0.0667,0.0185,0.2132,0.1948,96
+accounting_freelance_de,dryrun,Billomat,2,30,0.0667,0.0185,0.2132,0.1948,96
+accounting_freelance_de,dryrun,Bonsai,5,30,0.1667,0.0734,0.3356,0.2623,214
+accounting_freelance_de,dryrun,BuchhaltungsButler,2,30,0.0667,0.0185,0.2132,0.1948,96
+accounting_freelance_de,dryrun,Collmex,1,30,0.0333,0.0059,0.1667,0.1608,50
+accounting_freelance_de,dryrun,DATEV,2,30,0.0667,0.0185,0.2132,0.1948,96
+accounting_freelance_de,dryrun,Debitoor,2,30,0.0667,0.0185,0.2132,0.1948,96
+accounting_freelance_de,dryrun,Easybill,2,30,0.0667,0.0185,0.2132,0.1948,96
+accounting_freelance_de,dryrun,FastBill,1,30,0.0333,0.0059,0.1667,0.1608,50
+accounting_freelance_de,dryrun,FreeAgent,3,30,0.1,0.0346,0.2562,0.2216,139
+accounting_freelance_de,dryrun,FreshBooks,9,30,0.3,0.1666,0.4788,0.3121,323
+accounting_freelance_de,dryrun,GetMyInvoices,2,30,0.0667,0.0185,0.2132,0.1948,96
+accounting_freelance_de,dryrun,GnuCash,3,30,0.1,0.0346,0.2562,0.2216,139
+accounting_freelance_de,dryrun,Harvest,7,30,0.2333,0.1179,0.4093,0.2914,275
+accounting_freelance_de,dryrun,Holded,3,30,0.1,0.0346,0.2562,0.2216,139
+accounting_freelance_de,dryrun,Invoice Ninja,3,30,0.1,0.0346,0.2562,0.2216,139
+accounting_freelance_de,dryrun,Kashoo,6,30,0.2,0.095,0.3731,0.278,246
+accounting_freelance_de,dryrun,Kontist,1,30,0.0333,0.0059,0.1667,0.1608,50
+accounting_freelance_de,dryrun,Lexware Office,2,30,0.0667,0.0185,0.2132,0.1948,96
+accounting_freelance_de,dryrun,Moneybird,4,30,0.1333,0.0531,0.2968,0.2437,178
+accounting_freelance_de,dryrun,Norman,2,30,0.0667,0.0185,0.2132,0.1948,96
+accounting_freelance_de,dryrun,Odoo,5,30,0.1667,0.0734,0.3356,0.2623,214
+accounting_freelance_de,dryrun,Papierkram,2,30,0.0667,0.0185,0.2132,0.1948,96
+accounting_freelance_de,dryrun,Patriot,2,30,0.0667,0.0185,0.2132,0.1948,96
+accounting_freelance_de,dryrun,Pennylane,4,30,0.1333,0.0531,0.2968,0.2437,178
+accounting_freelance_de,dryrun,QuickBooks,15,30,0.5,0.3315,0.6685,0.3369,385
+accounting_freelance_de,dryrun,Sage,10,30,0.3333,0.1923,0.5122,0.3199,342
+accounting_freelance_de,dryrun,Scopevisio,2,30,0.0667,0.0185,0.2132,0.1948,96
+accounting_freelance_de,dryrun,WISO MeinBüro,2,30,0.0667,0.0185,0.2132,0.1948,96
+accounting_freelance_de,dryrun,Wave,6,30,0.2,0.095,0.3731,0.278,246
+accounting_freelance_de,dryrun,Xero,13,30,0.4333,0.2738,0.608,0.3343,378
+accounting_freelance_de,dryrun,Zervant,2,30,0.0667,0.0185,0.2132,0.1948,96
+accounting_freelance_de,dryrun,Zoho Books,10,30,0.3333,0.1923,0.5122,0.3199,342
+accounting_freelance_de,dryrun,Zoho Invoice,5,30,0.1667,0.0734,0.3356,0.2623,214
+accounting_freelance_de,dryrun,orgaMAX,2,30,0.0667,0.0185,0.2132,0.1948,96
+accounting_freelance_de,dryrun,sevDesk,2,30,0.0667,0.0185,0.2132,0.1948,96
+ai_writing,dryrun,Anyword,12,30,0.4,0.2459,0.5768,0.3309,369
+ai_writing,dryrun,Byword,3,30,0.1,0.0346,0.2562,0.2216,139
+ai_writing,dryrun,ChatGPT,6,30,0.2,0.095,0.3731,0.278,246
+ai_writing,dryrun,Claude,5,30,0.1667,0.0734,0.3356,0.2623,214
+ai_writing,dryrun,Clearscope,3,30,0.1,0.0346,0.2562,0.2216,139
+ai_writing,dryrun,Content at Scale,1,30,0.0333,0.0059,0.1667,0.1608,50
+ai_writing,dryrun,Copy.ai,8,30,0.2667,0.1418,0.4445,0.3027,301
+ai_writing,dryrun,Copysmith,6,30,0.2,0.095,0.3731,0.278,246
+ai_writing,dryrun,Frase,5,30,0.1667,0.0734,0.3356,0.2623,214
+ai_writing,dryrun,Gemini,2,30,0.0667,0.0185,0.2132,0.1948,96
+ai_writing,dryrun,Grammarly,8,30,0.2667,0.1418,0.4445,0.3027,301
+ai_writing,dryrun,HyperWrite,4,30,0.1333,0.0531,0.2968,0.2437,178
+ai_writing,dryrun,Jasper,20,30,0.6667,0.4878,0.8077,0.3199,342
+ai_writing,dryrun,Jenni,1,30,0.0333,0.0059,0.1667,0.1608,50
+ai_writing,dryrun,Lex,2,30,0.0667,0.0185,0.2132,0.1948,96
+ai_writing,dryrun,MarketMuse,2,30,0.0667,0.0185,0.2132,0.1948,96
+ai_writing,dryrun,Mindverse,2,30,0.0667,0.0185,0.2132,0.1948,96
+ai_writing,dryrun,Notion AI,5,30,0.1667,0.0734,0.3356,0.2623,214
+ai_writing,dryrun,QuillBot,5,30,0.1667,0.0734,0.3356,0.2623,214
+ai_writing,dryrun,Rytr,5,30,0.1667,0.0734,0.3356,0.2623,214
+ai_writing,dryrun,Scalenut,1,30,0.0333,0.0059,0.1667,0.1608,50
+ai_writing,dryrun,Simplified,3,30,0.1,0.0346,0.2562,0.2216,139
+ai_writing,dryrun,Sudowrite,6,30,0.2,0.095,0.3731,0.278,246
+ai_writing,dryrun,Surfer SEO,7,30,0.2333,0.1179,0.4093,0.2914,275
+ai_writing,dryrun,Wordtune,4,30,0.1333,0.0531,0.2968,0.2437,178
+ai_writing,dryrun,Writer,12,30,0.4,0.2459,0.5768,0.3309,369
+ai_writing,dryrun,Writesonic,11,30,0.3667,0.2187,0.5449,0.3261,357
+ai_writing,dryrun,neuroflash,1,30,0.0333,0.0059,0.1667,0.1608,50
+analytics_privacy,dryrun,Ackee,1,30,0.0333,0.0059,0.1667,0.1608,50
+analytics_privacy,dryrun,Amplitude,5,30,0.1667,0.0734,0.3356,0.2623,214
+analytics_privacy,dryrun,Clicky,3,30,0.1,0.0346,0.2562,0.2216,139
+analytics_privacy,dryrun,Cloudflare Web Analytics,5,30,0.1667,0.0734,0.3356,0.2623,214
+analytics_privacy,dryrun,Counter,6,30,0.2,0.095,0.3731,0.278,246
+analytics_privacy,dryrun,Fathom,12,30,0.4,0.2459,0.5768,0.3309,369
+analytics_privacy,dryrun,GoatCounter,5,30,0.1667,0.0734,0.3356,0.2623,214
+analytics_privacy,dryrun,Heap,2,30,0.0667,0.0185,0.2132,0.1948,96
+analytics_privacy,dryrun,Matomo,16,30,0.5333,0.3614,0.6977,0.3363,383
+analytics_privacy,dryrun,Mixpanel,6,30,0.2,0.095,0.3731,0.278,246
+analytics_privacy,dryrun,Open Web Analytics,4,30,0.1333,0.0531,0.2968,0.2437,178
+analytics_privacy,dryrun,Panelbear,4,30,0.1333,0.0531,0.2968,0.2437,178
+analytics_privacy,dryrun,Pirsch,8,30,0.2667,0.1418,0.4445,0.3027,301
+analytics_privacy,dryrun,Piwik PRO,9,30,0.3,0.1666,0.4788,0.3121,323
+analytics_privacy,dryrun,Plausible,21,30,0.7,0.5212,0.8334,0.3121,323
+analytics_privacy,dryrun,PostHog,5,30,0.1667,0.0734,0.3356,0.2623,214
+analytics_privacy,dryrun,Simple Analytics,12,30,0.4,0.2459,0.5768,0.3309,369
+analytics_privacy,dryrun,Splitbee,2,30,0.0667,0.0185,0.2132,0.1948,96
+analytics_privacy,dryrun,Statcounter,5,30,0.1667,0.0734,0.3356,0.2623,214
+analytics_privacy,dryrun,Swetrix,2,30,0.0667,0.0185,0.2132,0.1948,96
+analytics_privacy,dryrun,TelemetryDeck,4,30,0.1333,0.0531,0.2968,0.2437,178
+analytics_privacy,dryrun,Umami,2,30,0.0667,0.0185,0.2132,0.1948,96
+analytics_privacy,dryrun,Vercel Analytics,6,30,0.2,0.095,0.3731,0.278,246
+analytics_privacy,dryrun,Wide Angle Analytics,2,30,0.0667,0.0185,0.2132,0.1948,96
+analytics_privacy,dryrun,etracker,3,30,0.1,0.0346,0.2562,0.2216,139
+bi_dashboard,dryrun,Board,2,30,0.0667,0.0185,0.2132,0.1948,96
+bi_dashboard,dryrun,Cluvio,2,30,0.0667,0.0185,0.2132,0.1948,96
+bi_dashboard,dryrun,Count,2,30,0.0667,0.0185,0.2132,0.1948,96
+bi_dashboard,dryrun,Databox,6,30,0.2,0.095,0.3731,0.278,246
+bi_dashboard,dryrun,Domo,3,30,0.1,0.0346,0.2562,0.2216,139
+bi_dashboard,dryrun,Excel,2,30,0.0667,0.0185,0.2132,0.1948,96
+bi_dashboard,dryrun,Explo,2,30,0.0667,0.0185,0.2132,0.1948,96
+bi_dashboard,dryrun,GoodData,4,30,0.1333,0.0531,0.2968,0.2437,178
+bi_dashboard,dryrun,Google Sheets,4,30,0.1333,0.0531,0.2968,0.2437,178
+bi_dashboard,dryrun,Grafana,4,30,0.1333,0.0531,0.2968,0.2437,178
+bi_dashboard,dryrun,Hex,3,30,0.1,0.0346,0.2562,0.2216,139
+bi_dashboard,dryrun,Holistics,8,30,0.2667,0.1418,0.4445,0.3027,301
+bi_dashboard,dryrun,Jedox,4,30,0.1333,0.0531,0.2968,0.2437,178
+bi_dashboard,dryrun,Klipfolio,5,30,0.1667,0.0734,0.3356,0.2623,214
+bi_dashboard,dryrun,Lightdash,6,30,0.2,0.095,0.3731,0.278,246
+bi_dashboard,dryrun,Looker,22,30,0.7333,0.5555,0.8582,0.3027,301
+bi_dashboard,dryrun,Looker Studio,20,30,0.6667,0.4878,0.8077,0.3199,342
+bi_dashboard,dryrun,Luzmo,4,30,0.1333,0.0531,0.2968,0.2437,178
+bi_dashboard,dryrun,Metabase,8,30,0.2667,0.1418,0.4445,0.3027,301
+bi_dashboard,dryrun,Mode,4,30,0.1333,0.0531,0.2968,0.2437,178
+bi_dashboard,dryrun,Omni,2,30,0.0667,0.0185,0.2132,0.1948,96
+bi_dashboard,dryrun,Power BI,4,30,0.1333,0.0531,0.2968,0.2437,178
+bi_dashboard,dryrun,Preset,5,30,0.1667,0.0734,0.3356,0.2623,214
+bi_dashboard,dryrun,Qlik,7,30,0.2333,0.1179,0.4093,0.2914,275
+bi_dashboard,dryrun,Redash,8,30,0.2667,0.1418,0.4445,0.3027,301
+bi_dashboard,dryrun,Sigma,7,30,0.2333,0.1179,0.4093,0.2914,275
+bi_dashboard,dryrun,Superset,7,30,0.2333,0.1179,0.4093,0.2914,275
+bi_dashboard,dryrun,Tableau,10,30,0.3333,0.1923,0.5122,0.3199,342
+bi_dashboard,dryrun,ThoughtSpot,5,30,0.1667,0.0734,0.3356,0.2623,214
+cloud_hosting_startup,dryrun,AWS,5,30,0.1667,0.0734,0.3356,0.2623,214
+cloud_hosting_startup,dryrun,Akamai,1,30,0.0333,0.0059,0.1667,0.1608,50
+cloud_hosting_startup,dryrun,Azure,3,30,0.1,0.0346,0.2562,0.2216,139
+cloud_hosting_startup,dryrun,Cloudflare,2,30,0.0667,0.0185,0.2132,0.1948,96
+cloud_hosting_startup,dryrun,Contabo,1,30,0.0333,0.0059,0.1667,0.1608,50
+cloud_hosting_startup,dryrun,Coolify,1,30,0.0333,0.0059,0.1667,0.1608,50
+cloud_hosting_startup,dryrun,Deno Deploy,2,30,0.0667,0.0185,0.2132,0.1948,96
+cloud_hosting_startup,dryrun,DigitalOcean,2,30,0.0667,0.0185,0.2132,0.1948,96
+cloud_hosting_startup,dryrun,Fastly,4,30,0.1333,0.0531,0.2968,0.2437,178
+cloud_hosting_startup,dryrun,Firebase,1,30,0.0333,0.0059,0.1667,0.1608,50
+cloud_hosting_startup,dryrun,Fly.io,11,30,0.3667,0.2187,0.5449,0.3261,357
+cloud_hosting_startup,dryrun,Google Cloud,5,30,0.1667,0.0734,0.3356,0.2623,214
+cloud_hosting_startup,dryrun,Heroku,5,30,0.1667,0.0734,0.3356,0.2623,214
+cloud_hosting_startup,dryrun,Hetzner,5,30,0.1667,0.0734,0.3356,0.2623,214
+cloud_hosting_startup,dryrun,Kinsta,2,30,0.0667,0.0185,0.2132,0.1948,96
+cloud_hosting_startup,dryrun,Koyeb,3,30,0.1,0.0346,0.2562,0.2216,139
+cloud_hosting_startup,dryrun,Linode,9,30,0.3,0.1666,0.4788,0.3121,323
+cloud_hosting_startup,dryrun,Mittwald,3,30,0.1,0.0346,0.2562,0.2216,139
+cloud_hosting_startup,dryrun,Neon,3,30,0.1,0.0346,0.2562,0.2216,139
+cloud_hosting_startup,dryrun,Netlify,15,30,0.5,0.3315,0.6685,0.3369,385
+cloud_hosting_startup,dryrun,Northflank,3,30,0.1,0.0346,0.2562,0.2216,139
+cloud_hosting_startup,dryrun,OVHcloud,4,30,0.1333,0.0531,0.2968,0.2437,178
+cloud_hosting_startup,dryrun,PlanetScale,4,30,0.1333,0.0531,0.2968,0.2437,178
+cloud_hosting_startup,dryrun,Platform.sh,3,30,0.1,0.0346,0.2562,0.2216,139
+cloud_hosting_startup,dryrun,Porter,1,30,0.0333,0.0059,0.1667,0.1608,50
+cloud_hosting_startup,dryrun,Railway,6,30,0.2,0.095,0.3731,0.278,246
+cloud_hosting_startup,dryrun,Render,11,30,0.3667,0.2187,0.5449,0.3261,357
+cloud_hosting_startup,dryrun,STRATO,2,30,0.0667,0.0185,0.2132,0.1948,96
+cloud_hosting_startup,dryrun,Scaleway,3,30,0.1,0.0346,0.2562,0.2216,139
+cloud_hosting_startup,dryrun,Supabase,2,30,0.0667,0.0185,0.2132,0.1948,96
+cloud_hosting_startup,dryrun,Vercel,19,30,0.6333,0.4551,0.7813,0.3261,357
+cloud_hosting_startup,dryrun,Vultr,4,30,0.1333,0.0531,0.2968,0.2437,178
+cloud_hosting_startup,dryrun,netcup,5,30,0.1667,0.0734,0.3356,0.2623,214
+crm_agency,dryrun,1CRM,4,30,0.1333,0.0531,0.2968,0.2437,178
+crm_agency,dryrun,ADITO,3,30,0.1,0.0346,0.2562,0.2216,139
+crm_agency,dryrun,ActiveCampaign,2,30,0.0667,0.0185,0.2132,0.1948,96
+crm_agency,dryrun,Agile CRM,4,30,0.1333,0.0531,0.2968,0.2437,178
+crm_agency,dryrun,Airtable,2,30,0.0667,0.0185,0.2132,0.1948,96
+crm_agency,dryrun,Attio,4,30,0.1333,0.0531,0.2968,0.2437,178
+crm_agency,dryrun,BSI CRM,1,30,0.0333,0.0059,0.1667,0.1608,50
+crm_agency,dryrun,Bitrix24,4,30,0.1333,0.0531,0.2968,0.2437,178
+crm_agency,dryrun,CAS genesisWorld,4,30,0.1333,0.0531,0.2968,0.2437,178
+crm_agency,dryrun,Capsule CRM,3,30,0.1,0.0346,0.2562,0.2216,139
+crm_agency,dryrun,CentralStationCRM,2,30,0.0667,0.0185,0.2132,0.1948,96
+crm_agency,dryrun,Close,3,30,0.1,0.0346,0.2562,0.2216,139
+crm_agency,dryrun,Cobra CRM,1,30,0.0333,0.0059,0.1667,0.1608,50
+crm_agency,dryrun,Copper,5,30,0.1667,0.0734,0.3356,0.2623,214
+crm_agency,dryrun,EngageBay,2,30,0.0667,0.0185,0.2132,0.1948,96
+crm_agency,dryrun,Folk,5,30,0.1667,0.0734,0.3356,0.2623,214
+crm_agency,dryrun,Freshsales,9,30,0.3,0.1666,0.4788,0.3121,323
+crm_agency,dryrun,HighLevel,1,30,0.0333,0.0059,0.1667,0.1608,50
+crm_agency,dryrun,HubSpot,18,30,0.6,0.4232,0.7541,0.3309,369
+crm_agency,dryrun,Insightly,1,30,0.0333,0.0059,0.1667,0.1608,50
+crm_agency,dryrun,Keap,9,30,0.3,0.1666,0.4788,0.3121,323
+crm_agency,dryrun,Less Annoying CRM,3,30,0.1,0.0346,0.2562,0.2216,139
+crm_agency,dryrun,Microsoft Dynamics 365,1,30,0.0333,0.0059,0.1667,0.1608,50
+crm_agency,dryrun,Monday.com,2,30,0.0667,0.0185,0.2132,0.1948,96
+crm_agency,dryrun,Notion,2,30,0.0667,0.0185,0.2132,0.1948,96
+crm_agency,dryrun,Nutshell,2,30,0.0667,0.0185,0.2132,0.1948,96
+crm_agency,dryrun,Pipedrive,6,30,0.2,0.095,0.3731,0.278,246
+crm_agency,dryrun,Pipeliner,5,30,0.1667,0.0734,0.3356,0.2623,214
+crm_agency,dryrun,Sage CRM,2,30,0.0667,0.0185,0.2132,0.1948,96
+crm_agency,dryrun,Salesflare,4,30,0.1333,0.0531,0.2968,0.2437,178
+crm_agency,dryrun,Salesforce,10,30,0.3333,0.1923,0.5122,0.3199,342
+crm_agency,dryrun,Streak,1,30,0.0333,0.0059,0.1667,0.1608,50
+crm_agency,dryrun,SugarCRM,1,30,0.0333,0.0059,0.1667,0.1608,50
+crm_agency,dryrun,SuiteCRM,1,30,0.0333,0.0059,0.1667,0.1608,50
+crm_agency,dryrun,Teamleader,2,30,0.0667,0.0185,0.2132,0.1948,96
+crm_agency,dryrun,TecArt,2,30,0.0667,0.0185,0.2132,0.1948,96
+crm_agency,dryrun,Vtiger,5,30,0.1667,0.0734,0.3356,0.2623,214
+crm_agency,dryrun,Weclapp,2,30,0.0667,0.0185,0.2132,0.1948,96
+crm_agency,dryrun,Zendesk Sell,7,30,0.2333,0.1179,0.4093,0.2914,275
+crm_agency,dryrun,Zoho CRM,5,30,0.1667,0.0734,0.3356,0.2623,214
+crm_agency_de,dryrun,ADITO,1,30,0.0333,0.0059,0.1667,0.1608,50
+crm_agency_de,dryrun,ActiveCampaign,6,30,0.2,0.095,0.3731,0.278,246
+crm_agency_de,dryrun,Agile CRM,2,30,0.0667,0.0185,0.2132,0.1948,96
+crm_agency_de,dryrun,Attio,3,30,0.1,0.0346,0.2562,0.2216,139
+crm_agency_de,dryrun,BSI CRM,1,30,0.0333,0.0059,0.1667,0.1608,50
+crm_agency_de,dryrun,Bitrix24,4,30,0.1333,0.0531,0.2968,0.2437,178
+crm_agency_de,dryrun,CAS genesisWorld,2,30,0.0667,0.0185,0.2132,0.1948,96
+crm_agency_de,dryrun,Capsule CRM,4,30,0.1333,0.0531,0.2968,0.2437,178
+crm_agency_de,dryrun,CentralStationCRM,3,30,0.1,0.0346,0.2562,0.2216,139
+crm_agency_de,dryrun,Close,3,30,0.1,0.0346,0.2562,0.2216,139
+crm_agency_de,dryrun,Cobra CRM,1,30,0.0333,0.0059,0.1667,0.1608,50
+crm_agency_de,dryrun,Copper,4,30,0.1333,0.0531,0.2968,0.2437,178
+crm_agency_de,dryrun,EngageBay,1,30,0.0333,0.0059,0.1667,0.1608,50
+crm_agency_de,dryrun,Folk,4,30,0.1333,0.0531,0.2968,0.2437,178
+crm_agency_de,dryrun,Freshsales,6,30,0.2,0.095,0.3731,0.278,246
+crm_agency_de,dryrun,HighLevel,3,30,0.1,0.0346,0.2562,0.2216,139
+crm_agency_de,dryrun,HubSpot,16,30,0.5333,0.3614,0.6977,0.3363,383
+crm_agency_de,dryrun,Insightly,3,30,0.1,0.0346,0.2562,0.2216,139
+crm_agency_de,dryrun,Keap,8,30,0.2667,0.1418,0.4445,0.3027,301
+crm_agency_de,dryrun,Less Annoying CRM,6,30,0.2,0.095,0.3731,0.278,246
+crm_agency_de,dryrun,Microsoft Dynamics 365,1,30,0.0333,0.0059,0.1667,0.1608,50
+crm_agency_de,dryrun,Monday.com,7,30,0.2333,0.1179,0.4093,0.2914,275
+crm_agency_de,dryrun,Notion,3,30,0.1,0.0346,0.2562,0.2216,139
+crm_agency_de,dryrun,Nutshell,1,30,0.0333,0.0059,0.1667,0.1608,50
+crm_agency_de,dryrun,Odoo,2,30,0.0667,0.0185,0.2132,0.1948,96
+crm_agency_de,dryrun,Pipedrive,9,30,0.3,0.1666,0.4788,0.3121,323
+crm_agency_de,dryrun,Pipeliner,4,30,0.1333,0.0531,0.2968,0.2437,178
+crm_agency_de,dryrun,Sage CRM,2,30,0.0667,0.0185,0.2132,0.1948,96
+crm_agency_de,dryrun,Salesflare,3,30,0.1,0.0346,0.2562,0.2216,139
+crm_agency_de,dryrun,Salesforce,9,30,0.3,0.1666,0.4788,0.3121,323
+crm_agency_de,dryrun,Streak,2,30,0.0667,0.0185,0.2132,0.1948,96
+crm_agency_de,dryrun,SuiteCRM,3,30,0.1,0.0346,0.2562,0.2216,139
+crm_agency_de,dryrun,Teamleader,1,30,0.0333,0.0059,0.1667,0.1608,50
+crm_agency_de,dryrun,TecArt,5,30,0.1667,0.0734,0.3356,0.2623,214
+crm_agency_de,dryrun,Vtiger,1,30,0.0333,0.0059,0.1667,0.1608,50
+crm_agency_de,dryrun,Weclapp,1,30,0.0333,0.0059,0.1667,0.1608,50
+crm_agency_de,dryrun,Zendesk Sell,4,30,0.1333,0.0531,0.2968,0.2437,178
+crm_agency_de,dryrun,Zoho CRM,9,30,0.3,0.1666,0.4788,0.3121,323
+crm_agency_de,dryrun,snapADDY,2,30,0.0667,0.0185,0.2132,0.1948,96
+design_tool,dryrun,Adobe Illustrator,3,30,0.1,0.0346,0.2562,0.2216,139
+design_tool,dryrun,Adobe XD,14,30,0.4667,0.3023,0.6386,0.3363,383
+design_tool,dryrun,Affinity Designer,5,30,0.1667,0.0734,0.3356,0.2623,214
+design_tool,dryrun,Axure,5,30,0.1667,0.0734,0.3356,0.2623,214
+design_tool,dryrun,Balsamiq,9,30,0.3,0.1666,0.4788,0.3121,323
+design_tool,dryrun,Canva,8,30,0.2667,0.1418,0.4445,0.3027,301
+design_tool,dryrun,FigJam,4,30,0.1333,0.0531,0.2968,0.2437,178
+design_tool,dryrun,Figma,21,30,0.7,0.5212,0.8334,0.3121,323
+design_tool,dryrun,Framer,7,30,0.2333,0.1179,0.4093,0.2914,275
+design_tool,dryrun,InVision,3,30,0.1,0.0346,0.2562,0.2216,139
+design_tool,dryrun,Lunacy,6,30,0.2,0.095,0.3731,0.278,246
+design_tool,dryrun,Marvel,2,30,0.0667,0.0185,0.2132,0.1948,96
+design_tool,dryrun,Miro,2,30,0.0667,0.0185,0.2132,0.1948,96
+design_tool,dryrun,Moqups,7,30,0.2333,0.1179,0.4093,0.2914,275
+design_tool,dryrun,Origami Studio,2,30,0.0667,0.0185,0.2132,0.1948,96
+design_tool,dryrun,Penpot,6,30,0.2,0.095,0.3731,0.278,246
+design_tool,dryrun,Photoshop,3,30,0.1,0.0346,0.2562,0.2216,139
+design_tool,dryrun,Principle,2,30,0.0667,0.0185,0.2132,0.1948,96
+design_tool,dryrun,Proto.io,5,30,0.1667,0.0734,0.3356,0.2623,214
+design_tool,dryrun,Relume,2,30,0.0667,0.0185,0.2132,0.1948,96
+design_tool,dryrun,Rive,4,30,0.1333,0.0531,0.2968,0.2437,178
+design_tool,dryrun,Sketch,19,30,0.6333,0.4551,0.7813,0.3261,357
+design_tool,dryrun,Spline,4,30,0.1333,0.0531,0.2968,0.2437,178
+design_tool,dryrun,Uizard,2,30,0.0667,0.0185,0.2132,0.1948,96
+design_tool,dryrun,Whimsical,3,30,0.1,0.0346,0.2562,0.2216,139
+design_tool,dryrun,Zeplin,2,30,0.0667,0.0185,0.2132,0.1948,96
+ecommerce_platform,dryrun,Adobe Commerce,9,30,0.3,0.1666,0.4788,0.3121,323
+ecommerce_platform,dryrun,Big Cartel,3,30,0.1,0.0346,0.2562,0.2216,139
+ecommerce_platform,dryrun,BigCommerce,9,30,0.3,0.1666,0.4788,0.3121,323
+ecommerce_platform,dryrun,Ecwid,7,30,0.2333,0.1179,0.4093,0.2914,275
+ecommerce_platform,dryrun,Gambio,2,30,0.0667,0.0185,0.2132,0.1948,96
+ecommerce_platform,dryrun,JTL-Shop,1,30,0.0333,0.0059,0.1667,0.1608,50
+ecommerce_platform,dryrun,Lightspeed,4,30,0.1333,0.0531,0.2968,0.2437,178
+ecommerce_platform,dryrun,Magento,12,30,0.4,0.2459,0.5768,0.3309,369
+ecommerce_platform,dryrun,Medusa,3,30,0.1,0.0346,0.2562,0.2216,139
+ecommerce_platform,dryrun,OXID eSales,2,30,0.0667,0.0185,0.2132,0.1948,96
+ecommerce_platform,dryrun,OpenCart,10,30,0.3333,0.1923,0.5122,0.3199,342
+ecommerce_platform,dryrun,Plentymarkets,2,30,0.0667,0.0185,0.2132,0.1948,96
+ecommerce_platform,dryrun,PrestaShop,8,30,0.2667,0.1418,0.4445,0.3027,301
+ecommerce_platform,dryrun,Saleor,7,30,0.2333,0.1179,0.4093,0.2914,275
+ecommerce_platform,dryrun,Salesforce Commerce Cloud,4,30,0.1333,0.0531,0.2968,0.2437,178
+ecommerce_platform,dryrun,Shopify,20,30,0.6667,0.4878,0.8077,0.3199,342
+ecommerce_platform,dryrun,Shopify Plus,2,30,0.0667,0.0185,0.2132,0.1948,96
+ecommerce_platform,dryrun,Shopware,5,30,0.1667,0.0734,0.3356,0.2623,214
+ecommerce_platform,dryrun,Spryker,3,30,0.1,0.0346,0.2562,0.2216,139
+ecommerce_platform,dryrun,Squarespace,8,30,0.2667,0.1418,0.4445,0.3027,301
+ecommerce_platform,dryrun,Swell,5,30,0.1667,0.0734,0.3356,0.2623,214
+ecommerce_platform,dryrun,Sylius,2,30,0.0667,0.0185,0.2132,0.1948,96
+ecommerce_platform,dryrun,Webflow,5,30,0.1667,0.0734,0.3356,0.2623,214
+ecommerce_platform,dryrun,Wix,7,30,0.2333,0.1179,0.4093,0.2914,275
+ecommerce_platform,dryrun,WooCommerce,13,30,0.4333,0.2738,0.608,0.3343,378
+ecommerce_platform,dryrun,commercetools,5,30,0.1667,0.0734,0.3356,0.2623,214
+email_marketing,dryrun,AWeber,6,30,0.2,0.095,0.3731,0.278,246
+email_marketing,dryrun,ActiveCampaign,10,30,0.3333,0.1923,0.5122,0.3199,342
+email_marketing,dryrun,Braze,4,30,0.1333,0.0531,0.2968,0.2437,178
+email_marketing,dryrun,Brevo,10,30,0.3333,0.1923,0.5122,0.3199,342
+email_marketing,dryrun,Campaign Monitor,4,30,0.1333,0.0531,0.2968,0.2437,178
+email_marketing,dryrun,CleverReach,2,30,0.0667,0.0185,0.2132,0.1948,96
+email_marketing,dryrun,Constant Contact,7,30,0.2333,0.1179,0.4093,0.2914,275
+email_marketing,dryrun,ConvertKit,4,30,0.1333,0.0531,0.2968,0.2437,178
+email_marketing,dryrun,Customer.io,5,30,0.1667,0.0734,0.3356,0.2623,214
+email_marketing,dryrun,Drip,5,30,0.1667,0.0734,0.3356,0.2623,214
+email_marketing,dryrun,EmailOctopus,2,30,0.0667,0.0185,0.2132,0.1948,96
+email_marketing,dryrun,Emarsys,1,30,0.0333,0.0059,0.1667,0.1608,50
+email_marketing,dryrun,Evalanche,5,30,0.1667,0.0734,0.3356,0.2623,214
+email_marketing,dryrun,GetResponse,4,30,0.1333,0.0531,0.2968,0.2437,178
+email_marketing,dryrun,HubSpot,4,30,0.1333,0.0531,0.2968,0.2437,178
+email_marketing,dryrun,Inxmail,1,30,0.0333,0.0059,0.1667,0.1608,50
+email_marketing,dryrun,Iterable,2,30,0.0667,0.0185,0.2132,0.1948,96
+email_marketing,dryrun,Klaviyo,8,30,0.2667,0.1418,0.4445,0.3027,301
+email_marketing,dryrun,KlickTipp,1,30,0.0333,0.0059,0.1667,0.1608,50
+email_marketing,dryrun,Loops,1,30,0.0333,0.0059,0.1667,0.1608,50
+email_marketing,dryrun,Mailchimp,14,30,0.4667,0.3023,0.6386,0.3363,383
+email_marketing,dryrun,Maileon,3,30,0.1,0.0346,0.2562,0.2216,139
+email_marketing,dryrun,MailerLite,8,30,0.2667,0.1418,0.4445,0.3027,301
+email_marketing,dryrun,Mailingwork,1,30,0.0333,0.0059,0.1667,0.1608,50
+email_marketing,dryrun,Mailjet,2,30,0.0667,0.0185,0.2132,0.1948,96
+email_marketing,dryrun,Moosend,4,30,0.1333,0.0531,0.2968,0.2437,178
+email_marketing,dryrun,Newsletter2Go,2,30,0.0667,0.0185,0.2132,0.1948,96
+email_marketing,dryrun,Omnisend,9,30,0.3,0.1666,0.4788,0.3121,323
+email_marketing,dryrun,Optimizely,2,30,0.0667,0.0185,0.2132,0.1948,96
+email_marketing,dryrun,Postscript,4,30,0.1333,0.0531,0.2968,0.2437,178
+email_marketing,dryrun,Quentn,1,30,0.0333,0.0059,0.1667,0.1608,50
+email_marketing,dryrun,Resend,1,30,0.0333,0.0059,0.1667,0.1608,50
+email_marketing,dryrun,Substack,2,30,0.0667,0.0185,0.2132,0.1948,96
+email_marketing,dryrun,beehiiv,7,30,0.2333,0.1179,0.4093,0.2914,275
+email_marketing,dryrun,rapidmail,4,30,0.1333,0.0531,0.2968,0.2437,178
+email_marketing_de,dryrun,AWeber,3,30,0.1,0.0346,0.2562,0.2216,139
+email_marketing_de,dryrun,ActiveCampaign,12,30,0.4,0.2459,0.5768,0.3309,369
+email_marketing_de,dryrun,Attentive,1,30,0.0333,0.0059,0.1667,0.1608,50
+email_marketing_de,dryrun,Braze,5,30,0.1667,0.0734,0.3356,0.2623,214
+email_marketing_de,dryrun,Brevo,11,30,0.3667,0.2187,0.5449,0.3261,357
+email_marketing_de,dryrun,Campaign Monitor,6,30,0.2,0.095,0.3731,0.278,246
+email_marketing_de,dryrun,CleverElements,1,30,0.0333,0.0059,0.1667,0.1608,50
+email_marketing_de,dryrun,CleverReach,2,30,0.0667,0.0185,0.2132,0.1948,96
+email_marketing_de,dryrun,Constant Contact,4,30,0.1333,0.0531,0.2968,0.2437,178
+email_marketing_de,dryrun,ConvertKit,5,30,0.1667,0.0734,0.3356,0.2623,214
+email_marketing_de,dryrun,Customer.io,4,30,0.1333,0.0531,0.2968,0.2437,178
+email_marketing_de,dryrun,Drip,1,30,0.0333,0.0059,0.1667,0.1608,50
+email_marketing_de,dryrun,EmailOctopus,4,30,0.1333,0.0531,0.2968,0.2437,178
+email_marketing_de,dryrun,Emarsys,2,30,0.0667,0.0185,0.2132,0.1948,96
+email_marketing_de,dryrun,Evalanche,2,30,0.0667,0.0185,0.2132,0.1948,96
+email_marketing_de,dryrun,GetResponse,2,30,0.0667,0.0185,0.2132,0.1948,96
+email_marketing_de,dryrun,HubSpot,4,30,0.1333,0.0531,0.2968,0.2437,178
+email_marketing_de,dryrun,Inxmail,1,30,0.0333,0.0059,0.1667,0.1608,50
+email_marketing_de,dryrun,Iterable,5,30,0.1667,0.0734,0.3356,0.2623,214
+email_marketing_de,dryrun,Klaviyo,15,30,0.5,0.3315,0.6685,0.3369,385
+email_marketing_de,dryrun,KlickTipp,1,30,0.0333,0.0059,0.1667,0.1608,50
+email_marketing_de,dryrun,Loops,3,30,0.1,0.0346,0.2562,0.2216,139
+email_marketing_de,dryrun,Mailchimp,18,30,0.6,0.4232,0.7541,0.3309,369
+email_marketing_de,dryrun,MailerLite,5,30,0.1667,0.0734,0.3356,0.2623,214
+email_marketing_de,dryrun,Mailingwork,1,30,0.0333,0.0059,0.1667,0.1608,50
+email_marketing_de,dryrun,Mailjet,2,30,0.0667,0.0185,0.2132,0.1948,96
+email_marketing_de,dryrun,Moosend,3,30,0.1,0.0346,0.2562,0.2216,139
+email_marketing_de,dryrun,Newsletter2Go,5,30,0.1667,0.0734,0.3356,0.2623,214
+email_marketing_de,dryrun,Omnisend,5,30,0.1667,0.0734,0.3356,0.2623,214
+email_marketing_de,dryrun,Optimizely,1,30,0.0333,0.0059,0.1667,0.1608,50
+email_marketing_de,dryrun,Postscript,2,30,0.0667,0.0185,0.2132,0.1948,96
+email_marketing_de,dryrun,Quentn,4,30,0.1333,0.0531,0.2968,0.2437,178
+email_marketing_de,dryrun,Resend,3,30,0.1,0.0346,0.2562,0.2216,139
+email_marketing_de,dryrun,Sendlane,2,30,0.0667,0.0185,0.2132,0.1948,96
+email_marketing_de,dryrun,Substack,1,30,0.0333,0.0059,0.1667,0.1608,50
+email_marketing_de,dryrun,beehiiv,1,30,0.0333,0.0059,0.1667,0.1608,50
+email_marketing_de,dryrun,rapidmail,3,30,0.1,0.0346,0.2562,0.2216,139
+helpdesk_saas,dryrun,Chatwoot,4,30,0.1333,0.0531,0.2968,0.2437,178
+helpdesk_saas,dryrun,Crisp,9,30,0.3,0.1666,0.4788,0.3121,323
+helpdesk_saas,dryrun,Freshchat,4,30,0.1333,0.0531,0.2968,0.2437,178
+helpdesk_saas,dryrun,Freshdesk,8,30,0.2667,0.1418,0.4445,0.3027,301
+helpdesk_saas,dryrun,Gladly,6,30,0.2,0.095,0.3731,0.278,246
+helpdesk_saas,dryrun,Gorgias,7,30,0.2333,0.1179,0.4093,0.2914,275
+helpdesk_saas,dryrun,Groove,5,30,0.1667,0.0734,0.3356,0.2623,214
+helpdesk_saas,dryrun,Help Scout,7,30,0.2333,0.1179,0.4093,0.2914,275
+helpdesk_saas,dryrun,HelpCrunch,5,30,0.1667,0.0734,0.3356,0.2623,214
+helpdesk_saas,dryrun,Hiver,3,30,0.1,0.0346,0.2562,0.2216,139
+helpdesk_saas,dryrun,HubSpot Service Hub,12,30,0.4,0.2459,0.5768,0.3309,369
+helpdesk_saas,dryrun,Intercom,14,30,0.4667,0.3023,0.6386,0.3363,383
+helpdesk_saas,dryrun,Jira Service Management,3,30,0.1,0.0346,0.2562,0.2216,139
+helpdesk_saas,dryrun,Kayako,3,30,0.1,0.0346,0.2562,0.2216,139
+helpdesk_saas,dryrun,LiveAgent,3,30,0.1,0.0346,0.2562,0.2216,139
+helpdesk_saas,dryrun,Matrix42,2,30,0.0667,0.0185,0.2132,0.1948,96
+helpdesk_saas,dryrun,OTRS,1,30,0.0333,0.0059,0.1667,0.1608,50
+helpdesk_saas,dryrun,Plain,2,30,0.0667,0.0185,0.2132,0.1948,96
+helpdesk_saas,dryrun,Pylon,3,30,0.1,0.0346,0.2562,0.2216,139
+helpdesk_saas,dryrun,Re:amaze,5,30,0.1667,0.0734,0.3356,0.2623,214
+helpdesk_saas,dryrun,Richpanel,2,30,0.0667,0.0185,0.2132,0.1948,96
+helpdesk_saas,dryrun,Salesforce Service Cloud,4,30,0.1333,0.0531,0.2968,0.2437,178
+helpdesk_saas,dryrun,Serviceware,1,30,0.0333,0.0059,0.1667,0.1608,50
+helpdesk_saas,dryrun,TOPdesk,2,30,0.0667,0.0185,0.2132,0.1948,96
+helpdesk_saas,dryrun,Tidio,2,30,0.0667,0.0185,0.2132,0.1948,96
+helpdesk_saas,dryrun,USU,2,30,0.0667,0.0185,0.2132,0.1948,96
+helpdesk_saas,dryrun,Unthread,3,30,0.1,0.0346,0.2562,0.2216,139
+helpdesk_saas,dryrun,Userlike,3,30,0.1,0.0346,0.2562,0.2216,139
+helpdesk_saas,dryrun,Zammad,2,30,0.0667,0.0185,0.2132,0.1948,96
+helpdesk_saas,dryrun,Zendesk,18,30,0.6,0.4232,0.7541,0.3309,369
+helpdesk_saas,dryrun,Znuny,2,30,0.0667,0.0185,0.2132,0.1948,96
+helpdesk_saas,dryrun,Zoho Desk,3,30,0.1,0.0346,0.2562,0.2216,139
+helpdesk_saas_de,dryrun,Chatwoot,2,30,0.0667,0.0185,0.2132,0.1948,96
+helpdesk_saas_de,dryrun,Crisp,6,30,0.2,0.095,0.3731,0.278,246
+helpdesk_saas_de,dryrun,Freshchat,4,30,0.1333,0.0531,0.2968,0.2437,178
+helpdesk_saas_de,dryrun,Freshdesk,13,30,0.4333,0.2738,0.608,0.3343,378
+helpdesk_saas_de,dryrun,Gorgias,7,30,0.2333,0.1179,0.4093,0.2914,275
+helpdesk_saas_de,dryrun,Groove,3,30,0.1,0.0346,0.2562,0.2216,139
+helpdesk_saas_de,dryrun,Help Scout,12,30,0.4,0.2459,0.5768,0.3309,369
+helpdesk_saas_de,dryrun,HelpCrunch,4,30,0.1333,0.0531,0.2968,0.2437,178
+helpdesk_saas_de,dryrun,Hiver,2,30,0.0667,0.0185,0.2132,0.1948,96
+helpdesk_saas_de,dryrun,HubSpot Service Hub,4,30,0.1333,0.0531,0.2968,0.2437,178
+helpdesk_saas_de,dryrun,Intercom,13,30,0.4333,0.2738,0.608,0.3343,378
+helpdesk_saas_de,dryrun,Jira Service Management,3,30,0.1,0.0346,0.2562,0.2216,139
+helpdesk_saas_de,dryrun,Kayako,7,30,0.2333,0.1179,0.4093,0.2914,275
+helpdesk_saas_de,dryrun,LiveAgent,7,30,0.2333,0.1179,0.4093,0.2914,275
+helpdesk_saas_de,dryrun,Matrix42,3,30,0.1,0.0346,0.2562,0.2216,139
+helpdesk_saas_de,dryrun,Missive,1,30,0.0333,0.0059,0.1667,0.1608,50
+helpdesk_saas_de,dryrun,OTRS,1,30,0.0333,0.0059,0.1667,0.1608,50
+helpdesk_saas_de,dryrun,Plain,3,30,0.1,0.0346,0.2562,0.2216,139
+helpdesk_saas_de,dryrun,Pylon,2,30,0.0667,0.0185,0.2132,0.1948,96
+helpdesk_saas_de,dryrun,Re:amaze,3,30,0.1,0.0346,0.2562,0.2216,139
+helpdesk_saas_de,dryrun,Richpanel,2,30,0.0667,0.0185,0.2132,0.1948,96
+helpdesk_saas_de,dryrun,Salesforce Service Cloud,4,30,0.1333,0.0531,0.2968,0.2437,178
+helpdesk_saas_de,dryrun,Serviceware,2,30,0.0667,0.0185,0.2132,0.1948,96
+helpdesk_saas_de,dryrun,TOPdesk,3,30,0.1,0.0346,0.2562,0.2216,139
+helpdesk_saas_de,dryrun,Tidio,5,30,0.1667,0.0734,0.3356,0.2623,214
+helpdesk_saas_de,dryrun,USU,2,30,0.0667,0.0185,0.2132,0.1948,96
+helpdesk_saas_de,dryrun,Unthread,3,30,0.1,0.0346,0.2562,0.2216,139
+helpdesk_saas_de,dryrun,Userlike,1,30,0.0333,0.0059,0.1667,0.1608,50
+helpdesk_saas_de,dryrun,Zammad,3,30,0.1,0.0346,0.2562,0.2216,139
+helpdesk_saas_de,dryrun,Zendesk,16,30,0.5333,0.3614,0.6977,0.3363,383
+helpdesk_saas_de,dryrun,Znuny,2,30,0.0667,0.0185,0.2132,0.1948,96
+helpdesk_saas_de,dryrun,Zoho Desk,7,30,0.2333,0.1179,0.4093,0.2914,275
+hr_smb,dryrun,ADP,7,30,0.2333,0.1179,0.4093,0.2914,275
+hr_smb,dryrun,BambooHR,12,30,0.4,0.2459,0.5768,0.3309,369
+hr_smb,dryrun,Breathe HR,5,30,0.1667,0.0734,0.3356,0.2623,214
+hr_smb,dryrun,CharlieHR,2,30,0.0667,0.0185,0.2132,0.1948,96
+hr_smb,dryrun,Deel,6,30,0.2,0.095,0.3731,0.278,246
+hr_smb,dryrun,Factorial,7,30,0.2333,0.1179,0.4093,0.2914,275
+hr_smb,dryrun,Freshteam,1,30,0.0333,0.0059,0.1667,0.1608,50
+hr_smb,dryrun,Gusto,20,30,0.6667,0.4878,0.8077,0.3199,342
+hr_smb,dryrun,Haufe,1,30,0.0333,0.0059,0.1667,0.1608,50
+hr_smb,dryrun,HiBob,3,30,0.1,0.0346,0.2562,0.2216,139
+hr_smb,dryrun,Humaans,7,30,0.2333,0.1179,0.4093,0.2914,275
+hr_smb,dryrun,Insperity,5,30,0.1667,0.0734,0.3356,0.2623,214
+hr_smb,dryrun,Justworks,7,30,0.2333,0.1179,0.4093,0.2914,275
+hr_smb,dryrun,Lano,1,30,0.0333,0.0059,0.1667,0.1608,50
+hr_smb,dryrun,Multiplier,4,30,0.1333,0.0531,0.2968,0.2437,178
+hr_smb,dryrun,Namely,4,30,0.1333,0.0531,0.2968,0.2437,178
+hr_smb,dryrun,Oyster,2,30,0.0667,0.0185,0.2132,0.1948,96
+hr_smb,dryrun,Papaya Global,3,30,0.1,0.0346,0.2562,0.2216,139
+hr_smb,dryrun,Paychex,6,30,0.2,0.095,0.3731,0.278,246
+hr_smb,dryrun,Paycom,1,30,0.0333,0.0059,0.1667,0.1608,50
+hr_smb,dryrun,Paylocity,2,30,0.0667,0.0185,0.2132,0.1948,96
+hr_smb,dryrun,Personio,7,30,0.2333,0.1179,0.4093,0.2914,275
+hr_smb,dryrun,Remote,2,30,0.0667,0.0185,0.2132,0.1948,96
+hr_smb,dryrun,Rippling,9,30,0.3,0.1666,0.4788,0.3121,323
+hr_smb,dryrun,Sage HR,4,30,0.1333,0.0531,0.2968,0.2437,178
+hr_smb,dryrun,Sesame HR,3,30,0.1,0.0346,0.2562,0.2216,139
+hr_smb,dryrun,Softgarden,1,30,0.0333,0.0059,0.1667,0.1608,50
+hr_smb,dryrun,TriNet,5,30,0.1667,0.0734,0.3356,0.2623,214
+hr_smb,dryrun,Velocity Global,1,30,0.0333,0.0059,0.1667,0.1608,50
+hr_smb,dryrun,Workable,5,30,0.1667,0.0734,0.3356,0.2623,214
+hr_smb,dryrun,Workday,3,30,0.1,0.0346,0.2562,0.2216,139
+hr_smb,dryrun,Zenefits,2,30,0.0667,0.0185,0.2132,0.1948,96
+hr_smb,dryrun,Zoho People,2,30,0.0667,0.0185,0.2132,0.1948,96
+note_taking,dryrun,Amplenote,3,30,0.1,0.0346,0.2562,0.2216,139
+note_taking,dryrun,Anytype,7,30,0.2333,0.1179,0.4093,0.2914,275
+note_taking,dryrun,Apple Notes,1,30,0.0333,0.0059,0.1667,0.1608,50
+note_taking,dryrun,Bear,6,30,0.2,0.095,0.3731,0.278,246
+note_taking,dryrun,Capacities,6,30,0.2,0.095,0.3731,0.278,246
+note_taking,dryrun,Citavi,1,30,0.0333,0.0059,0.1667,0.1608,50
+note_taking,dryrun,Coda,6,30,0.2,0.095,0.3731,0.278,246
+note_taking,dryrun,Craft,5,30,0.1667,0.0734,0.3356,0.2623,214
+note_taking,dryrun,DEVONthink,4,30,0.1333,0.0531,0.2968,0.2437,178
+note_taking,dryrun,EndNote,4,30,0.1333,0.0531,0.2968,0.2437,178
+note_taking,dryrun,Evernote,8,30,0.2667,0.1418,0.4445,0.3027,301
+note_taking,dryrun,Google Keep,6,30,0.2,0.095,0.3731,0.278,246
+note_taking,dryrun,Heptabase,1,30,0.0333,0.0059,0.1667,0.1608,50
+note_taking,dryrun,Joplin,4,30,0.1333,0.0531,0.2968,0.2437,178
+note_taking,dryrun,Logseq,8,30,0.2667,0.1418,0.4445,0.3027,301
+note_taking,dryrun,Mem,5,30,0.1667,0.0734,0.3356,0.2623,214
+note_taking,dryrun,Mendeley,3,30,0.1,0.0346,0.2562,0.2216,139
+note_taking,dryrun,NotebookLM,1,30,0.0333,0.0059,0.1667,0.1608,50
+note_taking,dryrun,Notion,16,30,0.5333,0.3614,0.6977,0.3363,383
+note_taking,dryrun,Obsidian,12,30,0.4,0.2459,0.5768,0.3309,369
+note_taking,dryrun,OneNote,9,30,0.3,0.1666,0.4788,0.3121,323
+note_taking,dryrun,Paperpile,1,30,0.0333,0.0059,0.1667,0.1608,50
+note_taking,dryrun,Readwise,3,30,0.1,0.0346,0.2562,0.2216,139
+note_taking,dryrun,Readwise Reader,2,30,0.0667,0.0185,0.2132,0.1948,96
+note_taking,dryrun,Reflect,5,30,0.1667,0.0734,0.3356,0.2623,214
+note_taking,dryrun,RemNote,1,30,0.0333,0.0059,0.1667,0.1608,50
+note_taking,dryrun,Roam Research,4,30,0.1333,0.0531,0.2968,0.2437,178
+note_taking,dryrun,Scrivener,4,30,0.1333,0.0531,0.2968,0.2437,178
+note_taking,dryrun,Standard Notes,3,30,0.1,0.0346,0.2562,0.2216,139
+note_taking,dryrun,Supernotes,3,30,0.1,0.0346,0.2562,0.2216,139
+note_taking,dryrun,Tana,8,30,0.2667,0.1418,0.4445,0.3027,301
+note_taking,dryrun,Zotero,2,30,0.0667,0.0185,0.2132,0.1948,96
+password_manager_team,dryrun,1Password,19,30,0.6333,0.4551,0.7813,0.3261,357
+password_manager_team,dryrun,Bitwarden,13,30,0.4333,0.2738,0.608,0.3343,378
+password_manager_team,dryrun,Dashlane,11,30,0.3667,0.2187,0.5449,0.3261,357
+password_manager_team,dryrun,Enpass,5,30,0.1667,0.0734,0.3356,0.2623,214
+password_manager_team,dryrun,KeePass,8,30,0.2667,0.1418,0.4445,0.3027,301
+password_manager_team,dryrun,KeePassXC,5,30,0.1667,0.0734,0.3356,0.2623,214
+password_manager_team,dryrun,Keeper,13,30,0.4333,0.2738,0.608,0.3343,378
+password_manager_team,dryrun,LastPass,11,30,0.3667,0.2187,0.5449,0.3261,357
+password_manager_team,dryrun,NordPass,9,30,0.3,0.1666,0.4788,0.3121,323
+password_manager_team,dryrun,Padloc,5,30,0.1667,0.0734,0.3356,0.2623,214
+password_manager_team,dryrun,Passbolt,8,30,0.2667,0.1418,0.4445,0.3027,301
+password_manager_team,dryrun,Passwork,4,30,0.1333,0.0531,0.2968,0.2437,178
+password_manager_team,dryrun,Proton Pass,4,30,0.1333,0.0531,0.2968,0.2437,178
+password_manager_team,dryrun,RoboForm,10,30,0.3333,0.1923,0.5122,0.3199,342
+password_manager_team,dryrun,SecureSafe,4,30,0.1333,0.0531,0.2968,0.2437,178
+password_manager_team,dryrun,Teampass,5,30,0.1667,0.0734,0.3356,0.2623,214
+password_manager_team,dryrun,Uniqkey,4,30,0.1333,0.0531,0.2968,0.2437,178
+password_manager_team,dryrun,Vaultwarden,6,30,0.2,0.095,0.3731,0.278,246
+password_manager_team,dryrun,Zoho Vault,8,30,0.2667,0.1418,0.4445,0.3027,301
+password_manager_team,dryrun,heylogin,2,30,0.0667,0.0185,0.2132,0.1948,96
+pm_startup,dryrun,Airtable,4,30,0.1333,0.0531,0.2968,0.2437,178
+pm_startup,dryrun,Asana,16,30,0.5333,0.3614,0.6977,0.3363,383
+pm_startup,dryrun,Awork,3,30,0.1,0.0346,0.2562,0.2216,139
+pm_startup,dryrun,Basecamp,2,30,0.0667,0.0185,0.2132,0.1948,96
+pm_startup,dryrun,Blue Ant,3,30,0.1,0.0346,0.2562,0.2216,139
+pm_startup,dryrun,Can Do,2,30,0.0667,0.0185,0.2132,0.1948,96
+pm_startup,dryrun,ClickUp,4,30,0.1333,0.0531,0.2968,0.2437,178
+pm_startup,dryrun,Confluence,4,30,0.1333,0.0531,0.2968,0.2437,178
+pm_startup,dryrun,Factro,2,30,0.0667,0.0185,0.2132,0.1948,96
+pm_startup,dryrun,Height,5,30,0.1667,0.0734,0.3356,0.2623,214
+pm_startup,dryrun,Hive,3,30,0.1,0.0346,0.2562,0.2216,139
+pm_startup,dryrun,InLoox,2,30,0.0667,0.0185,0.2132,0.1948,96
+pm_startup,dryrun,Jira,13,30,0.4333,0.2738,0.608,0.3343,378
+pm_startup,dryrun,Leantime,3,30,0.1,0.0346,0.2562,0.2216,139
+pm_startup,dryrun,Linear,8,30,0.2667,0.1418,0.4445,0.3027,301
+pm_startup,dryrun,MeisterTask,2,30,0.0667,0.0185,0.2132,0.1948,96
+pm_startup,dryrun,Microsoft Planner,4,30,0.1333,0.0531,0.2968,0.2437,178
+pm_startup,dryrun,Microsoft Project,5,30,0.1667,0.0734,0.3356,0.2623,214
+pm_startup,dryrun,Miro,2,30,0.0667,0.0185,0.2132,0.1948,96
+pm_startup,dryrun,Monday.com,4,30,0.1333,0.0531,0.2968,0.2437,178
+pm_startup,dryrun,Motion,3,30,0.1,0.0346,0.2562,0.2216,139
+pm_startup,dryrun,Nifty,1,30,0.0333,0.0059,0.1667,0.1608,50
+pm_startup,dryrun,Notion,5,30,0.1667,0.0734,0.3356,0.2623,214
+pm_startup,dryrun,OpenProject,3,30,0.1,0.0346,0.2562,0.2216,139
+pm_startup,dryrun,Plane,4,30,0.1333,0.0531,0.2968,0.2437,178
+pm_startup,dryrun,Projektron BCS,4,30,0.1333,0.0531,0.2968,0.2437,178
+pm_startup,dryrun,Redmine,2,30,0.0667,0.0185,0.2132,0.1948,96
+pm_startup,dryrun,Shortcut,3,30,0.1,0.0346,0.2562,0.2216,139
+pm_startup,dryrun,Smartsheet,2,30,0.0667,0.0185,0.2132,0.1948,96
+pm_startup,dryrun,Stackfield,3,30,0.1,0.0346,0.2562,0.2216,139
+pm_startup,dryrun,Taiga,5,30,0.1667,0.0734,0.3356,0.2623,214
+pm_startup,dryrun,Todoist,3,30,0.1,0.0346,0.2562,0.2216,139
+pm_startup,dryrun,Trello,14,30,0.4667,0.3023,0.6386,0.3363,383
+pm_startup,dryrun,Wrike,1,30,0.0333,0.0059,0.1667,0.1608,50
+pm_startup,dryrun,Zenkit,2,30,0.0667,0.0185,0.2132,0.1948,96
+pm_startup,dryrun,Zoho Projects,4,30,0.1333,0.0531,0.2968,0.2437,178
+pm_startup_de,dryrun,Airtable,2,30,0.0667,0.0185,0.2132,0.1948,96
+pm_startup_de,dryrun,Asana,16,30,0.5333,0.3614,0.6977,0.3363,383
+pm_startup_de,dryrun,Awork,1,30,0.0333,0.0059,0.1667,0.1608,50
+pm_startup_de,dryrun,Basecamp,8,30,0.2667,0.1418,0.4445,0.3027,301
+pm_startup_de,dryrun,Blue Ant,3,30,0.1,0.0346,0.2562,0.2216,139
+pm_startup_de,dryrun,Can Do,2,30,0.0667,0.0185,0.2132,0.1948,96
+pm_startup_de,dryrun,ClickUp,10,30,0.3333,0.1923,0.5122,0.3199,342
+pm_startup_de,dryrun,Confluence,3,30,0.1,0.0346,0.2562,0.2216,139
+pm_startup_de,dryrun,Factro,2,30,0.0667,0.0185,0.2132,0.1948,96
+pm_startup_de,dryrun,Height,3,30,0.1,0.0346,0.2562,0.2216,139
+pm_startup_de,dryrun,Hive,4,30,0.1333,0.0531,0.2968,0.2437,178
+pm_startup_de,dryrun,InLoox,1,30,0.0333,0.0059,0.1667,0.1608,50
+pm_startup_de,dryrun,Jira,9,30,0.3,0.1666,0.4788,0.3121,323
+pm_startup_de,dryrun,Leantime,2,30,0.0667,0.0185,0.2132,0.1948,96
+pm_startup_de,dryrun,Linear,9,30,0.3,0.1666,0.4788,0.3121,323
+pm_startup_de,dryrun,MeisterTask,2,30,0.0667,0.0185,0.2132,0.1948,96
+pm_startup_de,dryrun,Microsoft Planner,1,30,0.0333,0.0059,0.1667,0.1608,50
+pm_startup_de,dryrun,Microsoft Project,5,30,0.1667,0.0734,0.3356,0.2623,214
+pm_startup_de,dryrun,Miro,2,30,0.0667,0.0185,0.2132,0.1948,96
+pm_startup_de,dryrun,Monday.com,8,30,0.2667,0.1418,0.4445,0.3027,301
+pm_startup_de,dryrun,Motion,2,30,0.0667,0.0185,0.2132,0.1948,96
+pm_startup_de,dryrun,Nifty,2,30,0.0667,0.0185,0.2132,0.1948,96
+pm_startup_de,dryrun,Notion,6,30,0.2,0.095,0.3731,0.278,246
+pm_startup_de,dryrun,OpenProject,2,30,0.0667,0.0185,0.2132,0.1948,96
+pm_startup_de,dryrun,Podio,1,30,0.0333,0.0059,0.1667,0.1608,50
+pm_startup_de,dryrun,Projektron BCS,1,30,0.0333,0.0059,0.1667,0.1608,50
+pm_startup_de,dryrun,Redmine,3,30,0.1,0.0346,0.2562,0.2216,139
+pm_startup_de,dryrun,Shortcut,4,30,0.1333,0.0531,0.2968,0.2437,178
+pm_startup_de,dryrun,Smartsheet,8,30,0.2667,0.1418,0.4445,0.3027,301
+pm_startup_de,dryrun,Stackfield,1,30,0.0333,0.0059,0.1667,0.1608,50
+pm_startup_de,dryrun,Taiga,1,30,0.0333,0.0059,0.1667,0.1608,50
+pm_startup_de,dryrun,Teamwork,4,30,0.1333,0.0531,0.2968,0.2437,178
+pm_startup_de,dryrun,Todoist,5,30,0.1667,0.0734,0.3356,0.2623,214
+pm_startup_de,dryrun,Trello,5,30,0.1667,0.0734,0.3356,0.2623,214
+pm_startup_de,dryrun,Wrike,6,30,0.2,0.095,0.3731,0.278,246
+pm_startup_de,dryrun,Zenkit,3,30,0.1,0.0346,0.2562,0.2216,139
+pm_startup_de,dryrun,Zoho Projects,3,30,0.1,0.0346,0.2562,0.2216,139
+video_conferencing,dryrun,Alfaview,4,30,0.1333,0.0531,0.2968,0.2437,178
+video_conferencing,dryrun,Around,9,30,0.3,0.1666,0.4788,0.3121,323
+video_conferencing,dryrun,BigBlueButton,5,30,0.1667,0.0734,0.3356,0.2623,214
+video_conferencing,dryrun,BlueJeans,2,30,0.0667,0.0185,0.2132,0.1948,96
+video_conferencing,dryrun,Butter,4,30,0.1333,0.0531,0.2968,0.2437,178
+video_conferencing,dryrun,Dialpad,5,30,0.1667,0.0734,0.3356,0.2623,214
+video_conferencing,dryrun,Discord,4,30,0.1333,0.0531,0.2968,0.2437,178
+video_conferencing,dryrun,Gather,5,30,0.1667,0.0734,0.3356,0.2623,214
+video_conferencing,dryrun,GoTo Meeting,7,30,0.2333,0.1179,0.4093,0.2914,275
+video_conferencing,dryrun,Google Meet,9,30,0.3,0.1666,0.4788,0.3121,323
+video_conferencing,dryrun,Jitsi,6,30,0.2,0.095,0.3731,0.278,246
+video_conferencing,dryrun,Livestorm,3,30,0.1,0.0346,0.2562,0.2216,139
+video_conferencing,dryrun,Microsoft Teams,20,30,0.6667,0.4878,0.8077,0.3199,342
+video_conferencing,dryrun,Nextcloud Talk,1,30,0.0333,0.0059,0.1667,0.1608,50
+video_conferencing,dryrun,Pop,4,30,0.1333,0.0531,0.2968,0.2437,178
+video_conferencing,dryrun,RingCentral,4,30,0.1333,0.0531,0.2968,0.2437,178
+video_conferencing,dryrun,Skype,2,30,0.0667,0.0185,0.2132,0.1948,96
+video_conferencing,dryrun,Slack Huddles,4,30,0.1333,0.0531,0.2968,0.2437,178
+video_conferencing,dryrun,TeamViewer,5,30,0.1667,0.0734,0.3356,0.2623,214
+video_conferencing,dryrun,Tuple,2,30,0.0667,0.0185,0.2132,0.1948,96
+video_conferencing,dryrun,Vowel,2,30,0.0667,0.0185,0.2132,0.1948,96
+video_conferencing,dryrun,Webex,8,30,0.2667,0.1418,0.4445,0.3027,301
+video_conferencing,dryrun,Whereby,7,30,0.2333,0.1179,0.4093,0.2914,275
+video_conferencing,dryrun,Wire,5,30,0.1667,0.0734,0.3356,0.2623,214
+video_conferencing,dryrun,Zoho Meeting,6,30,0.2,0.095,0.3731,0.278,246
+video_conferencing,dryrun,Zoom,17,30,0.5667,0.392,0.7262,0.3343,378
